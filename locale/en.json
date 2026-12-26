@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Paper QA for LaTeX",
+    "description": "Local-only manuscript QA for LaTeX writing: audit math and English-float rules, check references and citations, build with PDF-BibTeX-PDF-PDF, compare revisions for preserved proofs/algorithms/equations, and inspect the compiled PDF for overflow, collisions, abnormal whitespace and floats too far from their reference. Layout repair is conservative, backed up, rebuilt and kept only after measured improvement."
+  }
+}
